@@ -180,7 +180,7 @@ export const DATA: PortfolioData = {
       slug: 'punchio',
       desc: "Turns a team's Discord conversations into a searchable project record. Syncs messages incrementally, builds a local FAISS semantic index, and uses Groq-powered RAG to answer questions with source messages attached. Self-hosted React + FastAPI frontend with a SQLite message store.",
       tech: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'SQLite', 'Groq', 'Discord API', 'Docker'],
-      live: 'https://punchio.mharsh.me',
+      live: 'https://punchio.streamlit.app/',
       github: 'https://github.com/mekala-2405/Punch.io',
       preview: false,
       image: '/projects/punchio.webp',
